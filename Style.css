@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #020617;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    cursor: pointer;
+    color: white;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* Pages */
+.page {
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 50px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+}
+
+.hero-text span {
+    color: #38bdf8;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Upload Box */
+.upload-box {
+    border: 2px dashed #38bdf8;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+/* Features */
+.features {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: space-around;
+}
+
+.feature {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+}
+
+/* Products */
+.products {
+    padding: 60px 50px;
+}
+
+.product-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.product {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 12px;
+    width: 200px;
+    text-align: center;
+}
+
+/* Login */
+.login-box {
+    padding: 80px;
+    text-align: center;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+}
+
+/* Footer */
+.footer {
+    padding: 20px;
+    text-align: center;
+    background: #020617;
+}

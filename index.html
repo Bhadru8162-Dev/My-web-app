@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StyleAI</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">StyleAI</div>
+    <div class="nav-links">
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('shop')">Shop</a>
+        <a onclick="showPage('upload')">Upload</a>
+        <a onclick="showPage('login')">Login</a>
+    </div>
+</div>
+
+<!-- HOME PAGE -->
+<div id="home" class="page active">
+
+<div class="hero">
+    <div class="hero-text">
+        <h1>Find Your <span>Perfect Outfit</span> with AI</h1>
+        <p>Upload your photo and get personalized fashion recommendations instantly.</p>
+        <button class="btn" onclick="showPage('upload')">Get Started</button>
+    </div>
+
+    <div class="upload-box">
+        <h3>Upload Your Photo</h3>
+        <input type="file">
+    </div>
+</div>
+
+<div class="features">
+    <h2>Why Choose Us?</h2>
+    <div class="feature-grid">
+        <div class="feature">
+            <h3>AI Styling</h3>
+            <p>Get outfits based on your look</p>
+        </div>
+        <div class="feature">
+            <h3>Smart Filters</h3>
+            <p>Choose price, brand & style</p>
+        </div>
+        <div class="feature">
+            <h3>Easy Shopping</h3>
+            <p>Buy instantly</p>
+        </div>
+    </div>
+</div>
+
+</div>
+
+<!-- SHOP PAGE -->
+<div id="shop" class="page">
+    <div class="products">
+        <h2>Shop Products</h2>
+        <div class="product-grid">
+            <div class="product">
+                <h4>Casual Shirt</h4>
+                <p>₹999</p>
+                <button class="btn">Add</button>
+            </div>
+            <div class="product">
+                <h4>Denim Jacket</h4>
+                <p>₹1999</p>
+                <button class="btn">Add</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- UPLOAD PAGE -->
+<div id="upload" class="page">
+    <div class="login-box">
+        <h2>Upload Your Photo</h2>
+        <input type="file"><br>
+        <button class="btn">Get Recommendations</button>
+    </div>
+</div>
+
+<!-- LOGIN PAGE -->
+<div id="login" class="page">
+    <div class="login-box">
+        <h2>Login</h2>
+        <input type="text" placeholder="Email"><br>
+        <input type="password" placeholder="Password"><br>
+        <button class="btn">Login</button>
+    </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    © 2026 StyleAI | All Rights Reserved
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
